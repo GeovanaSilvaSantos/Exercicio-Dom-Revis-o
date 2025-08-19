@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício DOM 7</title>
+</head>
+<body>
+  <ul>
+    <li class="highlight">Item 1</li>
+    <li>Item 2</li>
+  </ul>
+
+  <script>
+    function removerHighlight() {
+      const itens = document.querySelectorAll('li');
+      itens.forEach(item => item.classList.remove('highlight'));
+    }
+
+    removerHighlight(); // Executa a função
+  </script>
+</body>
+</html>

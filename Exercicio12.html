@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício DOM 12</title>
+</head>
+<body>
+    <input type="text" id="campo-texto" placeholder="Digite um item">
+    <button id="btn-adicionar">Adicionar</button>
+    <ul id="lista">
+        <li>Item 1</li>
+    </ul>
+
+    <script>
+        document.getElementById('btn-adicionar').addEventListener('click', function() {
+            const input = document.getElementById('campo-texto');
+            const novoItem = document.createElement('li');
+            novoItem.textContent = input.value;
+            document.getElementById('lista').appendChild(novoItem);
+            input.value = '';  // Limpar o campo de texto
+        });
+    </script>
+</body>
+</html>
+
